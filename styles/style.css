@@ -1,0 +1,27 @@
+body{
+background-color:cyan;
+}
+h1{
+margin-left:20em;
+}
+h3{
+margin-left:20em;
+}
+div{
+width:50em;
+height:12em;
+margin-top:6em;
+margin-left:25em;
+margin-bottom:5em;
+}
+li{
+height:2em;
+}
+button{
+height:3em;
+width:6em;
+border-radius: 30%;
+}
+.retry{
+width: 16em;
+}
