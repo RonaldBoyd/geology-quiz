@@ -2,15 +2,16 @@
   display: flex;
   flex-wrap:wrap;
   justify-content:space-evenly;
-  align-items:space-evenly;
+  align-items:center;
   max-width:60em;
   max-height:60em;
  }
  body{
+margin:8px;
 background-color:cyan;
 }
 h1{
-margin-left:auto;
+margin-left:50%;
 }
 h2{
 margin-left:auto;
